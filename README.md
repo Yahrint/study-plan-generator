@@ -20,14 +20,13 @@ diagramas (žr. [`/prompts`](prompts)).
 ```
 study-plan-generator/
 ├── README.md                  ← šis failas
-├── prompts/                   ← testavimo prompt'ai (1.2.1)
-│   ├── 01-plantuml-architektura.md
-│   ├── 02-mermaid-diagramos.md
-│   └── 03-end-to-end-testavimas.md
-├── data/                      ← (X, y) poros (1.2.1)
-│   └── study_sessions.csv
-└── notebooks/                 ← Colab prototipas su Gemini API (1.2.2)
-    └── studyplan_ai_gemini.ipynb
+├── 1.2.2_study_plan_gemini.ipynb  ← Colab prototipas su Gemini API (1.2.2)
+├── prompts/                   ← prompt'ai pagal užduoties dalis
+│   ├── 1.1-plantuml-architektura.md   ← 1.1: PlantUML architektūra
+│   ├── 1.1-mermaid-diagramos.md       ← 1.1: Mermaid diagramos
+│   └── 1.2.1-end-to-end-testavimas.md ← 1.2.1: testavimo prompt'ai
+└── data/                      ← (X, y) poros (1.2.1)
+    └── study_sessions.csv
 ```
 
 ## End-to-end pavyzdžiai (min. 3)
@@ -51,6 +50,6 @@ study-plan-generator/
 
 ## Kaip paleisti prototipą
 
-1. Atidaryk `notebooks/studyplan_ai_gemini.ipynb` Google Colab aplinkoje.
+1. Atidaryk `1.2.2_study_plan_gemini.ipynb` Google Colab aplinkoje (arba File → Upload notebook iš GitHub).
 2. Įvesk savo `GOOGLE_API_KEY` (Google AI Studio → API key).
 3. Paleisk visas celes — sistema nuo įvesties iki išvesties veiks end-to-end.
