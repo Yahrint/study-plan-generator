@@ -22,6 +22,8 @@ study-plan-generator/
 ├── README.md                  ← šis failas
 ├── 1.2.2_study_plan_gemini.ipynb  ← 1.2.2: Colab prototipas su Gemini API
 ├── 1.4_cnn_studyplan.ipynb        ← 1.4: CNN užklausų vaizdų klasifikavimui
+├── 1.5a_one_image_studyplan.ipynb ← 1.5a: vieno vaizdo klasifikavimas (iš anksto apmokytas modelis)
+├── 1.5b_transfer_learning_studyplan.ipynb ← 1.5b: transfer learning ant užklausų vaizdų
 ├── 1.3a_nn_studyplan.ipynb               ← 1.3a: Neuroninis tinklas su savo duomenimis
 ├── 1.3b_decision_forests_studyplan.ipynb ← 1.3b: Decision Forests su savo duomenimis
 ├── prompts/                   ← prompt'ai pagal užduoties dalis
@@ -63,6 +65,7 @@ study-plan-generator/
 | 1.2.2 | `1.2.2_study_plan_gemini.ipynb` | Colab prototipas su Gemini API: apžvalga, paaiškintas kodas, E2E procesas, vizualizacija |
 | 1.3 | `1.3a_nn_studyplan.ipynb`, `1.3b_decision_forests_studyplan.ipynb` | NN ir Decision Forests su savo duomenimis (terminas 2025-10-12) |
 | 1.4 | `1.4_cnn_studyplan.ipynb`, `data/queries.csv` | CNN klasifikuoja užklausos vaizdą į plano tipą (4 klasės) |
+| 1.5 | `1.5a_one_image_studyplan.ipynb`, `1.5b_transfer_learning_studyplan.ipynb` | vieno vaizdo klasifikavimas + transfer learning su savo duomenimis |
 
 ## Kaip paleisti prototipą
 
