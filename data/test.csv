@@ -1,0 +1,7 @@
+student_id,subject,study_hours_total X,exam_score Y,days_to_exam,prior_level,passed
+s21,Duomenu strukturos,28,84,30,intermediate,1
+s22,Python,18,68,10,intermediate,1
+s23,Duomenu strukturos,36,96,21,advanced,1
+s24,Python,14,59,7,intermediate,0
+s25,Duomenu strukturos,26,80,14,advanced,1
+s26,Python,32,89,30,beginner,1

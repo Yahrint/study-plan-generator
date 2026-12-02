@@ -20,13 +20,17 @@ diagramas (žr. [`/prompts`](prompts)).
 ```
 study-plan-generator/
 ├── README.md                  ← šis failas
-├── 1.2.2_study_plan_gemini.ipynb  ← Colab prototipas su Gemini API (1.2.2)
+├── 1.2.2_study_plan_gemini.ipynb  ← 1.2.2: Colab prototipas su Gemini API
+├── 1.3a_nn_studyplan.ipynb               ← 1.3a: Neuroninis tinklas su savo duomenimis
+├── 1.3b_decision_forests_studyplan.ipynb ← 1.3b: Decision Forests su savo duomenimis
 ├── prompts/                   ← prompt'ai pagal užduoties dalis
 │   ├── 1.1-plantuml-architektura.md   ← 1.1: PlantUML architektūra
 │   ├── 1.1-mermaid-diagramos.md       ← 1.1: Mermaid diagramos
 │   └── 1.2.1-end-to-end-testavimas.md ← 1.2.1: testavimo prompt'ai
 └── data/                      ← (X, y) poros (1.2.1)
-    └── study_sessions.csv
+    ├── study_sessions.csv     ← visi 26 įrašai (X požymiai + y: exam_score Y, passed)
+    ├── train.csv              ← 20 mokymo (X, y) porų (1.3)
+    └── test.csv               ← 6 testavimo (X, y) poros (1.3)
 ```
 
 ## End-to-end pavyzdžiai (min. 3)
@@ -47,6 +51,15 @@ study-plan-generator/
 - **Įvestis:** 2 val. iki egzamino, tema — santrauka iš pateiktų skaidrių.
 - **DI atsakas:** greito kartojimo planas: 3 temos ciklai po 30 min. su 10 min. pertraukomis.
 - **Išvestis:** kompaktiškas „crash course" planas.
+
+## Užduočių dalių žemėlapis
+
+| Dalis | Vieta | Turinys |
+|---|---|---|
+| 1.1 | `prompts/1.1-plantuml-architektura.md`, `prompts/1.1-mermaid-diagramos.md` | Prompt'ai sistemai sukurti per PlantUML, tada per Mermaid |
+| 1.2.1 | `data/study_sessions.csv`, `prompts/1.2.1-end-to-end-testavimas.md` | (X, y) poros + testavimo prompt'ai (3 end-to-end pavyzdžiai) |
+| 1.2.2 | `1.2.2_study_plan_gemini.ipynb` | Colab prototipas su Gemini API: apžvalga, paaiškintas kodas, E2E procesas, vizualizacija |
+| 1.3 | `1.3a_nn_studyplan.ipynb`, `1.3b_decision_forests_studyplan.ipynb` | NN ir Decision Forests su savo duomenimis (terminas 2025-10-12) |
 
 ## Kaip paleisti prototipą
 
