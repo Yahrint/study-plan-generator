@@ -21,6 +21,7 @@ diagramas (žr. [`/prompts`](prompts)).
 study-plan-generator/
 ├── README.md                  ← šis failas
 ├── 1.2.2_study_plan_gemini.ipynb  ← 1.2.2: Colab prototipas su Gemini API
+├── 1.4_cnn_studyplan.ipynb        ← 1.4: CNN užklausų vaizdų klasifikavimui
 ├── 1.3a_nn_studyplan.ipynb               ← 1.3a: Neuroninis tinklas su savo duomenimis
 ├── 1.3b_decision_forests_studyplan.ipynb ← 1.3b: Decision Forests su savo duomenimis
 ├── prompts/                   ← prompt'ai pagal užduoties dalis
@@ -30,7 +31,8 @@ study-plan-generator/
 └── data/                      ← (X, y) poros (1.2.1)
     ├── study_sessions.csv     ← visi 26 įrašai (X požymiai + y: exam_score Y, passed)
     ├── train.csv              ← 20 mokymo (X, y) porų (1.3)
-    └── test.csv               ← 6 testavimo (X, y) poros (1.3)
+    ├── test.csv               ← 6 testavimo (X, y) poros (1.3)
+    └── queries.csv            ← 144 tekstinių užklausų (X, y) poros (1.4)
 ```
 
 ## End-to-end pavyzdžiai (min. 3)
@@ -60,6 +62,7 @@ study-plan-generator/
 | 1.2.1 | `data/study_sessions.csv`, `prompts/1.2.1-end-to-end-testavimas.md` | (X, y) poros + testavimo prompt'ai (3 end-to-end pavyzdžiai) |
 | 1.2.2 | `1.2.2_study_plan_gemini.ipynb` | Colab prototipas su Gemini API: apžvalga, paaiškintas kodas, E2E procesas, vizualizacija |
 | 1.3 | `1.3a_nn_studyplan.ipynb`, `1.3b_decision_forests_studyplan.ipynb` | NN ir Decision Forests su savo duomenimis (terminas 2025-10-12) |
+| 1.4 | `1.4_cnn_studyplan.ipynb`, `data/queries.csv` | CNN klasifikuoja užklausos vaizdą į plano tipą (4 klasės) |
 
 ## Kaip paleisti prototipą
 

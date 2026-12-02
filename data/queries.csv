@@ -1,0 +1,145 @@
+query,intent
+"Egzaminas po 2 dienų turiu tik 5 valandų — ką daryti?",crash_course
+"Egzaminas po 3 dienų turiu tik 5 valandų — ką daryti?",crash_course
+"Egzaminas po 7 dienų turiu tik 5 valandų — ką daryti?",crash_course
+"Egzaminas po 14 dienų turiu tik 5 valandų — ką daryti?",crash_course
+"Egzaminas po 21 dienų turiu tik 5 valandų — ką daryti?",crash_course
+"Egzaminas po 30 dienų turiu tik 5 valandų — ką daryti?",crash_course
+"Liko 5 valandų iki kontrolinio iš Python kaip išgyventi?",crash_course
+"Liko 5 valandų iki kontrolinio iš Duomenų struktūrų kaip išgyventi?",crash_course
+"Liko 5 valandų iki kontrolinio iš Matematikos kaip išgyventi?",crash_course
+"Liko 5 valandų iki kontrolinio iš Fizikos kaip išgyventi?",crash_course
+"Liko 5 valandų iki kontrolinio iš Anglų kalbos kaip išgyventi?",crash_course
+"Liko 5 valandų iki kontrolinio iš Istorijos kaip išgyventi?",crash_course
+"Turiu 5 val. ir egzaminą po 2 d. iš Python padėkite!",crash_course
+"Turiu 5 val. ir egzaminą po 2 d. iš Duomenų struktūrų padėkite!",crash_course
+"Turiu 5 val. ir egzaminą po 2 d. iš Matematikos padėkite!",crash_course
+"Turiu 5 val. ir egzaminą po 2 d. iš Fizikos padėkite!",crash_course
+"Turiu 5 val. ir egzaminą po 2 d. iš Anglų kalbos padėkite!",crash_course
+"Turiu 5 val. ir egzaminą po 2 d. iš Istorijos padėkite!",crash_course
+"Skubus mokymasis: Python 5 val. 2 dienos iki egzamino",crash_course
+"Skubus mokymasis: Duomenų struktūrų 5 val. 2 dienos iki egzamino",crash_course
+"Skubus mokymasis: Matematikos 5 val. 2 dienos iki egzamino",crash_course
+"Skubus mokymasis: Fizikos 5 val. 2 dienos iki egzamino",crash_course
+"Skubus mokymasis: Anglų kalbos 5 val. 2 dienos iki egzamino",crash_course
+"Skubus mokymasis: Istorijos 5 val. 2 dienos iki egzamino",crash_course
+"Kaip išlaikyti Python egzaminą turint 5 valandų?",crash_course
+"Kaip išlaikyti Duomenų struktūrų egzaminą turint 5 valandų?",crash_course
+"Kaip išlaikyti Matematikos egzaminą turint 5 valandų?",crash_course
+"Kaip išlaikyti Fizikos egzaminą turint 5 valandų?",crash_course
+"Kaip išlaikyti Anglų kalbos egzaminą turint 5 valandų?",crash_course
+"Kaip išlaikyti Istorijos egzaminą turint 5 valandų?",crash_course
+"Egzaminas rytoj tema Python turiu 5 valandų — greitas planas?",crash_course
+"Egzaminas rytoj tema Duomenų struktūrų turiu 5 valandų — greitas planas?",crash_course
+"Egzaminas rytoj tema Matematikos turiu 5 valandų — greitas planas?",crash_course
+"Egzaminas rytoj tema Fizikos turiu 5 valandų — greitas planas?",crash_course
+"Egzaminas rytoj tema Anglų kalbos turiu 5 valandų — greitas planas?",crash_course
+"Egzaminas rytoj tema Istorijos turiu 5 valandų — greitas planas?",crash_course
+"Reikia pakartoti Python per 2 dienų iki egzamino",exam_review
+"Reikia pakartoti Duomenų struktūrų per 2 dienų iki egzamino",exam_review
+"Reikia pakartoti Matematikos per 2 dienų iki egzamino",exam_review
+"Reikia pakartoti Fizikos per 2 dienų iki egzamino",exam_review
+"Reikia pakartoti Anglų kalbos per 2 dienų iki egzamino",exam_review
+"Reikia pakartoti Istorijos per 2 dienų iki egzamino",exam_review
+"Kaip efektyviai pakartoti Python per 5 valandų?",exam_review
+"Kaip efektyviai pakartoti Duomenų struktūrų per 5 valandų?",exam_review
+"Kaip efektyviai pakartoti Matematikos per 5 valandų?",exam_review
+"Kaip efektyviai pakartoti Fizikos per 5 valandų?",exam_review
+"Kaip efektyviai pakartoti Anglų kalbos per 5 valandų?",exam_review
+"Kaip efektyviai pakartoti Istorijos per 5 valandų?",exam_review
+"Sprendžiu uždavinius iš Python liko 2 dienų",exam_review
+"Sprendžiu uždavinius iš Duomenų struktūrų liko 2 dienų",exam_review
+"Sprendžiu uždavinius iš Matematikos liko 2 dienų",exam_review
+"Sprendžiu uždavinius iš Fizikos liko 2 dienų",exam_review
+"Sprendžiu uždavinius iš Anglų kalbos liko 2 dienų",exam_review
+"Sprendžiu uždavinius iš Istorijos liko 2 dienų",exam_review
+"Repeticija prieš Python egzaminą už 5 valandų",exam_review
+"Repeticija prieš Duomenų struktūrų egzaminą už 5 valandų",exam_review
+"Repeticija prieš Matematikos egzaminą už 5 valandų",exam_review
+"Repeticija prieš Fizikos egzaminą už 5 valandų",exam_review
+"Repeticija prieš Anglų kalbos egzaminą už 5 valandų",exam_review
+"Repeticija prieš Istorijos egzaminą už 5 valandų",exam_review
+"Kontrolinis iš Python po 2 dienų noriu pasikartoti",exam_review
+"Kontrolinis iš Duomenų struktūrų po 2 dienų noriu pasikartoti",exam_review
+"Kontrolinis iš Matematikos po 2 dienų noriu pasikartoti",exam_review
+"Kontrolinis iš Fizikos po 2 dienų noriu pasikartoti",exam_review
+"Kontrolinis iš Anglų kalbos po 2 dienų noriu pasikartoti",exam_review
+"Kontrolinis iš Istorijos po 2 dienų noriu pasikartoti",exam_review
+"Kartoju Python temas likus 5 valandų iki egzamino",exam_review
+"Kartoju Duomenų struktūrų temas likus 5 valandų iki egzamino",exam_review
+"Kartoju Matematikos temas likus 5 valandų iki egzamino",exam_review
+"Kartoju Fizikos temas likus 5 valandų iki egzamino",exam_review
+"Kartoju Anglų kalbos temas likus 5 valandų iki egzamino",exam_review
+"Kartoju Istorijos temas likus 5 valandų iki egzamino",exam_review
+"Turiu 5 valandų per savaitę Python mokymuisi sudarykite planą",balanced_plan
+"Turiu 5 valandų per savaitę Duomenų struktūrų mokymuisi sudarykite planą",balanced_plan
+"Turiu 5 valandų per savaitę Matematikos mokymuisi sudarykite planą",balanced_plan
+"Turiu 5 valandų per savaitę Fizikos mokymuisi sudarykite planą",balanced_plan
+"Turiu 5 valandų per savaitę Anglų kalbos mokymuisi sudarykite planą",balanced_plan
+"Turiu 5 valandų per savaitę Istorijos mokymuisi sudarykite planą",balanced_plan
+"Kaip paskirstyti 5 valandų per 2 dienų Python mokymuisi?",balanced_plan
+"Kaip paskirstyti 5 valandų per 2 dienų Duomenų struktūrų mokymuisi?",balanced_plan
+"Kaip paskirstyti 5 valandų per 2 dienų Matematikos mokymuisi?",balanced_plan
+"Kaip paskirstyti 5 valandų per 2 dienų Fizikos mokymuisi?",balanced_plan
+"Kaip paskirstyti 5 valandų per 2 dienų Anglų kalbos mokymuisi?",balanced_plan
+"Kaip paskirstyti 5 valandų per 2 dienų Istorijos mokymuisi?",balanced_plan
+"Planas Python dalykui: 5 val. per savaitę",balanced_plan
+"Planas Duomenų struktūrų dalykui: 5 val. per savaitę",balanced_plan
+"Planas Matematikos dalykui: 5 val. per savaitę",balanced_plan
+"Planas Fizikos dalykui: 5 val. per savaitę",balanced_plan
+"Planas Anglų kalbos dalykui: 5 val. per savaitę",balanced_plan
+"Planas Istorijos dalykui: 5 val. per savaitę",balanced_plan
+"Noriu mokytis Python po 5 val. per savaitę iki egzamino",balanced_plan
+"Noriu mokytis Duomenų struktūrų po 5 val. per savaitę iki egzamino",balanced_plan
+"Noriu mokytis Matematikos po 5 val. per savaitę iki egzamino",balanced_plan
+"Noriu mokytis Fizikos po 5 val. per savaitę iki egzamino",balanced_plan
+"Noriu mokytis Anglų kalbos po 5 val. per savaitę iki egzamino",balanced_plan
+"Noriu mokytis Istorijos po 5 val. per savaitę iki egzamino",balanced_plan
+"Sudarykite 5 valandų planą Python per 2 dienų",balanced_plan
+"Sudarykite 5 valandų planą Duomenų struktūrų per 2 dienų",balanced_plan
+"Sudarykite 5 valandų planą Matematikos per 2 dienų",balanced_plan
+"Sudarykite 5 valandų planą Fizikos per 2 dienų",balanced_plan
+"Sudarykite 5 valandų planą Anglų kalbos per 2 dienų",balanced_plan
+"Sudarykite 5 valandų planą Istorijos per 2 dienų",balanced_plan
+"Kaip mokytis Python turint 5 valandų per savaitę?",balanced_plan
+"Kaip mokytis Duomenų struktūrų turint 5 valandų per savaitę?",balanced_plan
+"Kaip mokytis Matematikos turint 5 valandų per savaitę?",balanced_plan
+"Kaip mokytis Fizikos turint 5 valandų per savaitę?",balanced_plan
+"Kaip mokytis Anglų kalbos turint 5 valandų per savaitę?",balanced_plan
+"Kaip mokytis Istorijos turint 5 valandų per savaitę?",balanced_plan
+"Noriu gilintis į Python turiu 5 valandų per savaitę",deep_dive
+"Noriu gilintis į Duomenų struktūrų turiu 5 valandų per savaitę",deep_dive
+"Noriu gilintis į Matematikos turiu 5 valandų per savaitę",deep_dive
+"Noriu gilintis į Fizikos turiu 5 valandų per savaitę",deep_dive
+"Noriu gilintis į Anglų kalbos turiu 5 valandų per savaitę",deep_dive
+"Noriu gilintis į Istorijos turiu 5 valandų per savaitę",deep_dive
+"Gilus Python kursas: 5 valandų per 2 dienų",deep_dive
+"Gilus Duomenų struktūrų kursas: 5 valandų per 2 dienų",deep_dive
+"Gilus Matematikos kursas: 5 valandų per 2 dienų",deep_dive
+"Gilus Fizikos kursas: 5 valandų per 2 dienų",deep_dive
+"Gilus Anglų kalbos kursas: 5 valandų per 2 dienų",deep_dive
+"Gilus Istorijos kursas: 5 valandų per 2 dienų",deep_dive
+"Turiu daug laiko — 5 valandų Python mokymuisi per 2 dienų",deep_dive
+"Turiu daug laiko — 5 valandų Duomenų struktūrų mokymuisi per 2 dienų",deep_dive
+"Turiu daug laiko — 5 valandų Matematikos mokymuisi per 2 dienų",deep_dive
+"Turiu daug laiko — 5 valandų Fizikos mokymuisi per 2 dienų",deep_dive
+"Turiu daug laiko — 5 valandų Anglų kalbos mokymuisi per 2 dienų",deep_dive
+"Turiu daug laiko — 5 valandų Istorijos mokymuisi per 2 dienų",deep_dive
+"Noriu išmanyti Python per 2 dienų turėdamas 5 valandų",deep_dive
+"Noriu išmanyti Duomenų struktūrų per 2 dienų turėdamas 5 valandų",deep_dive
+"Noriu išmanyti Matematikos per 2 dienų turėdamas 5 valandų",deep_dive
+"Noriu išmanyti Fizikos per 2 dienų turėdamas 5 valandų",deep_dive
+"Noriu išmanyti Anglų kalbos per 2 dienų turėdamas 5 valandų",deep_dive
+"Noriu išmanyti Istorijos per 2 dienų turėdamas 5 valandų",deep_dive
+"Sunkūs Python uždaviniai 5 valandų per savaitę",deep_dive
+"Sunkūs Duomenų struktūrų uždaviniai 5 valandų per savaitę",deep_dive
+"Sunkūs Matematikos uždaviniai 5 valandų per savaitę",deep_dive
+"Sunkūs Fizikos uždaviniai 5 valandų per savaitę",deep_dive
+"Sunkūs Anglų kalbos uždaviniai 5 valandų per savaitę",deep_dive
+"Sunkūs Istorijos uždaviniai 5 valandų per savaitę",deep_dive
+"Mokymosi projektas iš Python — 5 val. per 2 dienų",deep_dive
+"Mokymosi projektas iš Duomenų struktūrų — 5 val. per 2 dienų",deep_dive
+"Mokymosi projektas iš Matematikos — 5 val. per 2 dienų",deep_dive
+"Mokymosi projektas iš Fizikos — 5 val. per 2 dienų",deep_dive
+"Mokymosi projektas iš Anglų kalbos — 5 val. per 2 dienų",deep_dive
+"Mokymosi projektas iš Istorijos — 5 val. per 2 dienų",deep_dive
